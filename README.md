@@ -82,6 +82,17 @@ The model's R-squared indicates that it explains approximately **37.41% of the v
 
 MAPE is not useful for this dataset in its current form because the target includes zero values (and very small values). Percentage errors become undefined or extremely large when actual values are zero or close to zero. The extremely large reported MAPE should therefore not be interpreted as a meaningful percentage prediction error.
 
+### Visualizations
+
+**Raw vs. Log-Transformed Precipitation Distribution**
+![Comparison of raw and log1p-transformed daily precipitation distributions](figures/raw_vs_transformed_prec.png)
+
+**Correlation Heatmap**
+![Correlation heatmap of atmospheric variables and log-transformed precipitation](figures/corr_heatmap_prec.png)
+
+**Actual vs. Predicted Precipitation (`log1p` scale)**
+![Actual vs predicted log-transformed daily precipitation](figures/true_vs_predicted_values.png)
+
 ## Key Findings and Interpretation
 
 - Relative humidity has the strongest correlation with the transformed precipitation target among the variables shown in the notebook's correlation heatmap.
