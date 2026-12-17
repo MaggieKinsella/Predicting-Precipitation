@@ -127,8 +127,8 @@ Predicting-Precipitation/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
-cd <your-repository-folder>
+git clone https://github.com/MaggieKinsella/Predicting-Precipitation.git
+cd Predicting-Precipitation
 ```
 
 ### 2. Install dependencies
