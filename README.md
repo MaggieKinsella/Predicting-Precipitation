@@ -85,13 +85,13 @@ MAPE is not useful for this dataset in its current form because the target inclu
 ### Visualizations
 
 **Raw vs. Log-Transformed Precipitation Distribution**
-![Comparison of raw and log1p-transformed daily precipitation distributions](figures/raw_vs_transformed_prec.png)
+![Comparison of raw and log1p-transformed daily precipitation distributions](figures/raw%20vs%20transformed%20prec.png)
 
 **Correlation Heatmap**
-![Correlation heatmap of atmospheric variables and log-transformed precipitation](figures/corr_heatmap_prec.png)
+![Correlation heatmap of atmospheric variables and log-transformed precipitation](figures/corr%20heatmap%20prec.png)
 
 **Actual vs. Predicted Precipitation (`log1p` scale)**
-![Actual vs predicted log-transformed daily precipitation](figures/true_vs_predicted_values.png)
+![Actual vs predicted log-transformed daily precipitation](figures/true%20vs%20predicted%20values.png)
 
 ## Key Findings and Interpretation
 
