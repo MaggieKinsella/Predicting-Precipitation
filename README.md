@@ -127,10 +127,14 @@ These are associations and predictive findings from this analysis; they should n
 
 ```text
 Predicting-Precipitation/
+├── figures/
+│   ├── raw vs transformed prec.png
+│   ├── corr heatmap prec.png
+│   └── true vs predicted values.png
+├── .gitignore
 ├── Predicting_Precipitation.ipynb
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
 ## Getting Started
